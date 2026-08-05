@@ -25,7 +25,7 @@ try {
 const app = initializeApp({
     credential: cert(serviceAccount),
     databaseURL:
-        "https://stockflow-16991-default-rtdb.firebaseio.com/",
+        "https://stockflow-518c9-default-rtdb.firebaseio.com/",
 });
 const db = getFirestore(app);
 const auth = getAuth(app);
